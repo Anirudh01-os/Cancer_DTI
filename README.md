@@ -1,4 +1,15 @@
-CancerDTI — AI Drug Discovery SystemCancerDTI is an open-source, AI-powered system that predicts the interaction between a drug molecule and a cancer-related protein target. It is designed specifically for small labs, researchers in developing countries, and students who want to understand the decision, not just the answer.  🚨 The ProblemDeveloping a single drug costs an average of $2.5 billion.  The process takes 10–15 years per drug.  There is an 86% failure rate in clinical trials.  Existing AI tools are often closed-source, inaccessible black boxes that require deep cheminformatics knowledge and cost millions in licensing fees.  💡 The SolutionCancerDTI combines Graph Neural Networks (GNNs) for molecular understanding, protein language models for biological target encoding, and an explainability layer. It visually shows why a particular molecule is predicted to be effective or harmful, atom by atom.  Core ModulesModule 1: DTI Predictor: Predicts whether a drug molecule will bind to a cancer protein target. It outputs a binding score (0–1) and a prediction confidence interval.  Module 2: ADMET Screener: Predicts the drug's safety and bioavailability profile. It generates scores for Absorption, Distribution, Metabolism, Excretion, and Toxicity.  Module 3: Explainer & Visualiser: Shows why the model made its prediction. It generates an atom-by-atom attention heatmap and an interactive 3D structure.  🏗️ System ArchitectureThe high-level architecture of the system is designed as follows:  Plaintext  USER INPUT (Drug Name / SMILES + Cancer Target)
+CancerDTI — 
+AI Drug Discovery SystemCancerDTI is an open-source, AI-powered system that predicts the interaction between a drug molecule and a cancer-related protein target. It is designed specifically for small labs, researchers in developing countries, and students who want to understand the decision, not just the answer.  
+🚨 The ProblemDeveloping a single drug costs an average of $2.5 billion.  
+The process takes 10–15 years per drug.
+There is an 86% failure rate in clinical trials.  Existing AI tools are often closed-source, inaccessible black boxes that require deep cheminformatics knowledge and cost millions in licensing fees.  
+💡 The SolutionCancerDTI combines Graph Neural Networks (GNNs) for molecular understanding, protein language models for biological target encoding, and an explainability layer. It visually shows why a particular molecule is predicted to be effective or harmful, atom by atom.  
+
+Core ModulesModule 
+       1: DTI Predictor: Predicts whether a drug molecule will bind to a cancer protein target. It outputs a binding score (0–1) and a prediction confidence interval.  Module 
+       2: ADMET Screener: Predicts the drug's safety and bioavailability profile. It generates scores for Absorption, Distribution, Metabolism, Excretion, and Toxicity.  
+       Module 3: Explainer & Visualiser: Shows why the model made its prediction. It generates an atom-by-atom attention heatmap and an interactive 3D structure. 
+🏗️ System ArchitectureThe high-level architecture of the system is designed as follows:  Plaintext  USER INPUT (Drug Name / SMILES + Cancer Target)
        |                          |
        v                          v
   Drug Encoder               Protein Encoder
